@@ -22,6 +22,12 @@
           "label": "Link Garden",
           "url": "https://github.com/realjuangalt/linkgarden/",
           "thumbnailEmoji": "🍀"
+        },
+        {
+          "type": "link",
+          "label": "Liquid Group Chat",
+          "url": "https://realjuangalt.github.io/liquid-group-chat/",
+          "thumbnailEmoji": "💧"
         }
       ],
       "thumbnailEmoji": "💻"
