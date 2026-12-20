@@ -1,41 +1,186 @@
 {
   "title": "Juan Galt",
-  "description": "Street Philosopher, Artist, Writer, Podcaster and Vibe Coder. Business Reporter at BitcoinMagazine.com",
-  "image": "https://x.com/JuanSGalt/photo",
+  "description": "Street Philosopher, Vibe Coder, Bitcoin Nerd. Founder @StudioGulch — \"I'm not a religious person, but I have faith in luck\"",
+  "image": "assets/avatar.jpg",
   "items": [
     {
-      "type": "link",
-      "label": "Bitcoin Magazine Articles",
-      "url": "https://bitcoinmagazine.com/authors/juan-galt"
+      "type": "page",
+      "label": "Studio Gulch",
+      "thumbnailEmoji": "🎬",
+      "items": [
+        {
+          "type": "link",
+          "label": "Studio Gulch",
+          "url": "https://studiogulch.com",
+          "thumbnailEmoji": "🏠"
+        },
+        {
+          "type": "link",
+          "label": "X @StudioGulch",
+          "url": "https://x.com/StudioGulch",
+          "thumbnailEmoji": "𝕏"
+        },
+        {
+          "type": "link",
+          "label": "Instagram @gulch.studio",
+          "url": "https://www.instagram.com/gulch.studio",
+          "thumbnailEmoji": "📸"
+        },
+        {
+          "type": "link",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@StudioGulch",
+          "thumbnailEmoji": "▶️"
+        }
+      ]
     },
     {
       "type": "link",
-      "label": "Twitter",
-      "url": "https://x.com/JuanSGalt"
+      "label": "Bitcoin News / The Juan Galt Show",
+      "url": "https://bitcoinnews.com",
+      "thumbnailEmoji": "📺"
     },
     {
       "type": "page",
       "label": "Open Source Projects & Vibe Coding",
+      "thumbnailEmoji": "💻",
       "items": [
+        {
+          "type": "page",
+          "label": "Bitcoin Tools",
+          "thumbnailEmoji": "₿",
+          "items": [
+            {
+              "type": "link",
+              "label": "Core Explorer",
+              "url": "https://v0-core-explorer.vercel.app/",
+              "thumbnailEmoji": "🔍"
+            },
+            {
+              "type": "link",
+              "label": "COLDCARD Seed Path",
+              "url": "https://realjuangalt.github.io/coldcard-rng-review-page/",
+              "thumbnailEmoji": "🎲"
+            },
+            {
+              "type": "link",
+              "label": "Lottery Mining vs Powerball",
+              "url": "https://realjuangalt.github.io/lottery-mining-calculator/",
+              "thumbnailEmoji": "🎰"
+            },
+            {
+              "type": "link",
+              "label": "BitAgora Charts",
+              "url": "https://realjuangalt.github.io/bitagora-charts/",
+              "thumbnailEmoji": "📊"
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "label": "Games & Interactive",
+          "thumbnailEmoji": "🎮",
+          "items": [
+            {
+              "type": "link",
+              "label": "ZAPCADE",
+              "url": "https://realjuangalt.github.io/zapcade/",
+              "thumbnailEmoji": "⚡"
+            },
+            {
+              "type": "link",
+              "label": "Ashtapada",
+              "url": "https://realjuangalt.github.io/Ashtapada/",
+              "thumbnailEmoji": "♟️"
+            },
+            {
+              "type": "link",
+              "label": "Club Bink",
+              "url": "https://realjuangalt.github.io/club-bink-static/",
+              "thumbnailEmoji": "🃏"
+            },
+            {
+              "type": "link",
+              "label": "Descensus ad Inferos",
+              "url": "https://realjuangalt.github.io/descensus-ad-inferos/",
+              "thumbnailEmoji": "🔥"
+            },
+            {
+              "type": "link",
+              "label": "Ancient Sci-fi Timeline",
+              "url": "https://realjuangalt.github.io/Ancient-scifi-timeline-static/",
+              "thumbnailEmoji": "🛸"
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "label": "NFT & Digital Art",
+          "thumbnailEmoji": "🐸",
+          "items": [
+            {
+              "type": "link",
+              "label": "Rare Pepe World",
+              "url": "https://realjuangalt.github.io/rarepepeworld-static/",
+              "thumbnailEmoji": "🌍"
+            },
+            {
+              "type": "link",
+              "label": "Pepe Thug Life AR",
+              "url": "https://realjuangalt.github.io/pepethuglife-ar/",
+              "thumbnailEmoji": "🕶️"
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "label": "Chat & Communication",
+          "thumbnailEmoji": "💬",
+          "items": [
+            {
+              "type": "link",
+              "label": "Liquid Group Chat",
+              "url": "https://realjuangalt.github.io/liquid-group-chat/",
+              "thumbnailEmoji": "💧"
+            },
+            {
+              "type": "link",
+              "label": "Cypher Chat",
+              "url": "https://realjuangalt.github.io/cypher-chat/",
+              "thumbnailEmoji": "🔐"
+            }
+          ]
+        },
         {
           "type": "link",
           "label": "Link Garden",
           "url": "https://github.com/realjuangalt/linkgarden/",
           "thumbnailEmoji": "🍀"
-        },
-        {
-          "type": "link",
-          "label": "Liquid Group Chat",
-          "url": "https://realjuangalt.github.io/liquid-group-chat/",
-          "thumbnailEmoji": "💧"
         }
-      ],
-      "thumbnailEmoji": "💻"
+      ]
+    },
+    {
+      "type": "link",
+      "label": "Bitcoin Magazine Articles (2025–2026)",
+      "url": "https://bitcoinmagazine.com/authors/juan-galt",
+      "thumbnailEmoji": "📰"
+    },
+    {
+      "type": "link",
+      "label": "X (Twitter)",
+      "url": "https://x.com/JuanSGalt",
+      "thumbnailEmoji": "𝕏"
+    },
+    {
+      "type": "link",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/juangalt",
+      "thumbnailEmoji": "📸"
     },
     {
       "type": "link",
       "label": "Blog",
-      "url": "https://juangalt.substack.com/",
+      "url": "https://blog.juangalt.com/",
       "thumbnailEmoji": "📝"
     },
     {
